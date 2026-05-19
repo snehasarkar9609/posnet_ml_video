@@ -1,0 +1,37 @@
+<html>
+<head>
+    <title>PoseNet Demo</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.4.0/lib/p5.js"></script>
+    <script src="https://unpkg.com/ml5@0.6.0/dist/ml5.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>PoseNet Demo</h1>
+
+    <!-- ✅ MOVE HERE -->
+    <div class="divine-bg"></div>
+    <div class="sparkles"></div>
+    <div class="rain"></div>
+
+    <script src="sketch.js"></script>
+
+    <!-- ✅ ADD THIS SCRIPT -->
+    <script>
+const sparkleContainer = document.querySelector('.sparkles');
+
+for (let i = 0; i < 80; i++) {
+    let s = document.createElement('div');
+    s.classList.add('sparkle');
+
+    s.style.left = Math.random() * 100 + 'vw';
+    s.style.top = Math.random() * 100 + 'vh';
+    s.style.animationDuration = (Math.random() * 3 + 2) + 's';
+
+    sparkleContainer.appendChild(s);
+}
+</script>
+</body>
+</html>
